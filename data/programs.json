@@ -10,14 +10,14 @@
     "link": "https://www.studyinjapan.go.jp/en/"
   },
   {
-    "name": "Chevening Scholarship",
+    "name": "Chevening Scholarships",
     "type": "scholarship",
     "country": "United Kingdom",
     "level": "Master",
     "language": "English",
     "funding": "Full",
     "deadline": "Varies, check the official website",
-    "link": "https://www.chevening.org"
+    "link": "https://www.chevening.org/scholarships/application-timeline/"
   },
   {
     "name": "DAAD Scholarships",
@@ -30,6 +30,16 @@
     "link": "https://www.daad.de/en/"
   },
   {
+    "name": "DAAD Development-Related Postgraduate Courses (EPOS)",
+    "type": "scholarship",
+    "country": "Germany",
+    "level": "all",
+    "language": "English, German",
+    "funding": "full",
+    "deadline": "varies",
+    "link": "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database/?detail=50076777"
+  },
+  {
     "name": "Fulbright Program",
     "type": "scholarship",
     "country": "United States",
@@ -38,6 +48,16 @@
     "funding": "Full",
     "deadline": "Varies, check the official website",
     "link": "https://fulbrightprogram.org"
+  },
+  {
+    "name": "Fulbright Foreign Student Program",
+    "type": "scholarship",
+    "country": "United States",
+    "level": "all",
+    "language": "English",
+    "funding": "varies",
+    "deadline": "varies",
+    "link": "https://foreign.fulbrightonline.org/about/foreign-student-program"
   },
   {
     "name": "Erasmus+",
@@ -58,6 +78,16 @@
     "funding": "Full",
     "deadline": "Varies, check the official website",
     "link": "https://www.studyinkorea.go.kr/ko/plan/scholarship.do"
+  },
+  {
+    "name": "Global Korea Scholarship for Undergraduate Degrees (GKS-U)",
+    "type": "scholarship",
+    "country": "South Korea",
+    "level": "bachelor",
+    "language": "Korean, English",
+    "funding": "full",
+    "deadline": "varies",
+    "link": "https://studyinkorea.go.kr/in/plan/scholarship.do"
   },
   {
     "name": "France Excellence Eiffel Scholarship Program",
@@ -83,11 +113,11 @@
     "name": "Chinese Government Scholarship (CSC)",
     "type": "scholarship",
     "country": "China",
-    "level": "Bachelor, Master, PhD",
+    "level": "all",
     "language": "Chinese, English",
-    "funding": "Full",
-    "deadline": "Varies, check the official website",
-    "link": "https://us.china-embassy.gov.cn/eng/lxfw/studyinchina/chinesegovernmentscholarship/"
+    "funding": "full",
+    "deadline": "varies",
+    "link": "https://campuschina.org/scholarships/index.html"
   },
   {
     "name": "Australia Awards Scholarships",
@@ -110,7 +140,7 @@
     "link": "https://www.gatescambridge.org/"
   },
   {
-    "name": "SI Scholarship for Global Professionals",
+    "name": "Swedish Institute Scholarships for Global Professionals",
     "type": "scholarship",
     "country": "Sweden",
     "level": "Master",
@@ -227,7 +257,97 @@
     "language": "English, Spanish",
     "funding": "Partial",
     "deadline": "Varies, check the official website",
-    "link": "http://www.oas.org/en/scholarships/"
+    "link": "https://www.oas.org/en/scholarships/"
+  },
+  {
+    "name": "Türkiye Scholarships",
+    "type": "scholarship",
+    "country": "Turkey",
+    "level": "all",
+    "language": "Turkish, English",
+    "funding": "full",
+    "deadline": "annual",
+    "link": "https://turkiyeburslari.gov.tr"
+  },
+  {
+    "name": "Stipendium Hungaricum Scholarship Programme",
+    "type": "scholarship",
+    "country": "Hungary",
+    "level": "all",
+    "language": "English, Hungarian",
+    "funding": "partial",
+    "deadline": "2027-01-15",
+    "link": "https://stipendiumhungaricum.hu/apply/"
+  },
+  {
+    "name": "Manaaki New Zealand Scholarships",
+    "type": "scholarship",
+    "country": "New Zealand",
+    "level": "all",
+    "language": "English",
+    "funding": "full",
+    "deadline": "varies",
+    "link": "https://www.nzscholarships.govt.nz/"
+  },
+  {
+    "name": "TaiwanICDF International Higher Education Scholarship Program",
+    "type": "scholarship",
+    "country": "Taiwan",
+    "level": "all",
+    "language": "English",
+    "funding": "full",
+    "deadline": "2027-03-15",
+    "link": "https://www.icdf.org.tw/wSite/ct?xItem=12505&ctNode=31562&mp=2"
+  },
+  {
+    "name": "University Mobility in Asia and the Pacific (UMAP)",
+    "type": "exchange",
+    "country": "Asia-Pacific",
+    "level": "all",
+    "language": "English, varies",
+    "funding": "varies",
+    "deadline": "varies",
+    "link": "https://umap.org/"
+  },
+  {
+    "name": "ISEP Study Abroad",
+    "type": "exchange",
+    "country": "Global",
+    "level": "bachelor",
+    "language": "varies",
+    "funding": "varies",
+    "deadline": "varies",
+    "link": "https://www.isepstudyabroad.org/"
+  },
+  {
+    "name": "SUNY COIL Global Network",
+    "type": "virtual",
+    "country": "Global",
+    "level": "all",
+    "language": "varies",
+    "funding": "varies",
+    "deadline": "varies",
+    "link": "https://coil.suny.edu/global-network/"
+  },
+  {
+    "name": "Soliya Connect Program",
+    "type": "virtual",
+    "country": "Global (online)",
+    "level": "all",
+    "language": "English",
+    "funding": "varies",
+    "deadline": "varies",
+    "link": "https://soliya.net/connect-program"
+  },
+  {
+    "name": "Mexican Government Excellence Scholarships for Foreigners (AMEXCID)",
+    "type": "scholarship",
+    "country": "Mexico",
+    "level": "all",
+    "language": "Spanish",
+    "funding": "varies",
+    "deadline": "annual",
+    "link": "https://www.gob.mx/amexcid/acciones-y-programas/becas-para-extranjeros-29785"
   }
 ]
 
