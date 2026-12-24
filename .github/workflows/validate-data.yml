@@ -4,6 +4,7 @@ on:
   pull_request:
     paths:
       - "data/programs.json"
+      - "scripts/validate-programs.mjs"
       - ".github/workflows/validate-data.yml"
 
 jobs:
@@ -14,25 +15,6 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: "22"
-      - name: Validate JSON syntax and required fields
-        run: |
-          node -e '
-            const fs = require("fs");
-            const data = JSON.parse(fs.readFileSync("data/programs.json", "utf8"));
-            if (!Array.isArray(data) || data.length === 0) {
-              throw new Error("programs.json must be a non-empty array");
-            }
-            const required = ["name", "type", "country", "level", "language", "funding", "deadline", "link"];
-            for (const [i, item] of data.entries()) {
-              for (const key of required) {
-                if (typeof item[key] !== "string" || !item[key].trim()) {
-                  throw new Error(`Entry ${i} missing valid "${key}"`);
-                }
-              }
-              const url = new URL(item.link);
-              if (!["http:", "https:"].includes(url.protocol)) {
-                throw new Error(`Entry ${i} has non-HTTP(S) link: ${item.link}`);
-              }
-            }
-            console.log(`Validated ${data.length} programs.`);
-          '
+      - name: Validate programs data
+        run: node scripts/validate-programs.mjs
+
