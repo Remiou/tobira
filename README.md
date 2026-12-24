@@ -36,11 +36,8 @@ Early stage. Program rules, funding, and deadlines change often—always verify 
 
 Contributions of all kinds are welcome, including data, translations, documentation, and code.
 
-1. Browse the [open issues](../../issues), especially those labeled `good first issue`.
-2. Fork the repo and create a branch.
-3. Open a pull request describing your change (entries live in `data/programs.json`).
-
-A `CONTRIBUTING.md` with more detail is coming soon.
+See the [contribution guide](CONTRIBUTING.md) to suggest a program, report a
+problem, or open a pull request.
 
 ## License
 
