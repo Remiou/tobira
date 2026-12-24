@@ -168,6 +168,9 @@
       <option value="all">All types</option>
       <option value="scholarship">Scholarship</option>
       <option value="exchange">Exchange</option>
+      <option value="research">Research</option>
+      <option value="summer-school">Summer school</option>
+      <option value="fellowship">Fellowship</option>
     </select>
     <select id="levelFilter">
       <option value="all">All levels</option>
@@ -255,11 +258,23 @@
         countries.map(c => `<option value="${c.toLowerCase()}">${c}</option>`).join('');
     }
 
+    function escapeHtml(value) {
+      return String(value || '')
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;');
+    }
+
     function escapeAttr(value) {
       return String(value || '')
         .replace(/&/g, '&amp;')
         .replace(/"/g, '&quot;')
         .replace(/</g, '&lt;');
+    }
+
+    function normalizeType(value) {
+      return String(value || '').toLowerCase().trim().replace(/[\s_-]+/g, '-');
     }
 
     function render(programs) {
@@ -279,7 +294,7 @@
         return `
           <article class="card">
             <div class="card-top">
-              <h2>${p.name}</h2>
+              <h2>${escapeHtml(p.name)}</h2>
               <button
                 type="button"
                 class="save-btn ${isSaved ? 'saved' : ''}"
@@ -288,14 +303,14 @@
               >${isSaved ? '★ Saved' : '☆ Save'}</button>
             </div>
             <div class="tags">
-              <span class="tag">${p.type || 'Program'}</span>
-              ${p.country ? `<span class="tag neutral">${p.country}</span>` : ''}
-              ${p.funding ? `<span class="tag neutral">${p.funding}</span>` : ''}
-              ${langs.map(l => `<span class="tag neutral">${l}</span>`).join('')}
+              <span class="tag">${escapeHtml(p.type || 'Program')}</span>
+              ${p.country ? `<span class="tag neutral">${escapeHtml(p.country)}</span>` : ''}
+              ${p.funding ? `<span class="tag neutral">${escapeHtml(p.funding)}</span>` : ''}
+              ${langs.map(l => `<span class="tag neutral">${escapeHtml(l)}</span>`).join('')}
             </div>
             <div class="meta">
-              ${p.level ? `<strong>Level:</strong> ${p.level}<br>` : ''}
-              ${p.deadline ? `<strong>Deadline:</strong> ${p.deadline}` : ''}
+              ${p.level ? `<strong>Level:</strong> ${escapeHtml(p.level)}<br>` : ''}
+              ${p.deadline ? `<strong>Deadline:</strong> ${escapeHtml(p.deadline)}` : ''}
             </div>
             <a href="${escapeAttr(p.link)}" target="_blank" rel="noopener noreferrer">Official site →</a>
           </article>
@@ -306,7 +321,7 @@
     function applyFilters() {
       const q = searchEl.value.toLowerCase().trim();
       const country = countryEl.value.toLowerCase();
-      const type = typeEl.value.toLowerCase();
+      const type = normalizeType(typeEl.value);
       const level = levelEl.value.toLowerCase();
       const funding = fundingEl.value.toLowerCase();
       const lang = langEl.value.toLowerCase();
@@ -321,7 +336,7 @@
           levelText.includes(q) ||
           langText.includes(q);
         const matchesCountry = country === 'all' || (p.country || '').toLowerCase() === country;
-        const matchesType = type === 'all' || (p.type || '').toLowerCase() === type;
+        const matchesType = type === 'all' || normalizeType(p.type) === type;
         const matchesLevel = level === 'all' || levelText.includes(level);
         const matchesFunding = funding === 'all' || (p.funding || '').toLowerCase().includes(funding);
         const matchesLang = lang === 'all' || langText.includes(lang);
@@ -380,7 +395,7 @@
       })
       .catch(err => {
         countEl.textContent = '0 programs loaded';
-        resultsEl.innerHTML = `<p class="empty">Error: ${err.message}</p>`;
+        resultsEl.innerHTML = `<p class="empty">Error: ${escapeHtml(err.message)}</p>`;
       });
 
     [searchEl, countryEl, typeEl, levelEl, fundingEl, langEl].forEach(el => {
@@ -390,6 +405,7 @@
   </script>
 </body>
 </html>
+
 
 
 
