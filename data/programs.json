@@ -348,6 +348,156 @@
     "funding": "varies",
     "deadline": "annual",
     "link": "https://www.gob.mx/amexcid/acciones-y-programas/becas-para-extranjeros-29785"
+  },
+  {
+    "name": "CERN Summer Student Programme",
+    "type": "research",
+    "country": "Switzerland",
+    "level": "bachelor, master",
+    "language": "english",
+    "funding": "stipend",
+    "deadline": "varies",
+    "link": "https://home.cern/summer-student-programme/"
+  },
+  {
+    "name": "UCL Summer School",
+    "type": "summer-school",
+    "country": "United Kingdom",
+    "level": "bachelor, master",
+    "language": "english",
+    "funding": "self-funded",
+    "deadline": "varies",
+    "link": "https://www.ucl.ac.uk/study/prospective-students/summer-school"
+  },
+  {
+    "name": "SNU International Summer Program (ISP)",
+    "type": "summer-school",
+    "country": "South Korea",
+    "level": "bachelor, master",
+    "language": "english",
+    "funding": "self-funded",
+    "deadline": "varies",
+    "link": "https://summer.snu.ac.kr/"
+  },
+  {
+    "name": "DAAD University Summer Courses",
+    "type": "summer-school",
+    "country": "Germany",
+    "level": "bachelor",
+    "language": "german",
+    "funding": "partially-funded",
+    "deadline": "varies",
+    "link": "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database/?detail=50035295"
+  },
+  {
+    "name": "ETH Student Summer Research Fellowship (SSRF)",
+    "type": "research",
+    "country": "Switzerland",
+    "level": "bachelor, master",
+    "language": "english",
+    "funding": "stipend",
+    "deadline": "varies",
+    "link": "https://inf.ethz.ch/studies/summer-research-fellowship.html"
+  },
+  {
+    "name": "IMPRS Student Summer Research Internships (MPI-CBG)",
+    "type": "research",
+    "country": "Germany",
+    "level": "bachelor, master",
+    "language": "english",
+    "funding": "stipend",
+    "deadline": "varies",
+    "link": "https://imprs.mpi-cbg.de/3768/Internships"
+  },
+  {
+    "name": "Max Planck Institutes in Computer Science Internships",
+    "type": "research",
+    "country": "Germany",
+    "level": "bachelor, master, phd",
+    "language": "english",
+    "funding": "varies",
+    "deadline": "varies",
+    "link": "https://www.cis.mpg.de/internships/"
+  },
+  {
+    "name": "RIKEN CBS Summer Program",
+    "type": "research",
+    "country": "Japan",
+    "level": "master, phd, postdoc",
+    "language": "english",
+    "funding": "conditional",
+    "deadline": "varies",
+    "link": "https://cbs.riken.jp/en/summer/"
+  },
+  {
+    "name": "Inria Research Internships",
+    "type": "research",
+    "country": "France",
+    "level": "bachelor, master, phd",
+    "language": "english, french",
+    "funding": "varies",
+    "deadline": "varies",
+    "link": "https://www.inria.fr/en/do-internship"
+  },
+  {
+    "name": "NIH Summer Internship Program (SIP)",
+    "type": "research",
+    "country": "United States",
+    "level": "bachelor, master, phd",
+    "language": "english",
+    "funding": "stipend",
+    "deadline": "varies",
+    "link": "https://www.training.nih.gov/research-training/pb/sip/"
+  },
+  {
+    "name": "JSPS Research Fellowships for Young Scientists",
+    "type": "fellowship",
+    "country": "Japan",
+    "level": "phd, postdoc",
+    "language": "english, japanese",
+    "funding": "fully-funded",
+    "deadline": "varies",
+    "link": "https://www.jsps.go.jp/english/e-pd/"
+  },
+  {
+    "name": "Marie Sklodowska-Curie Actions Postdoctoral Fellowships",
+    "type": "fellowship",
+    "country": "European Union",
+    "level": "postdoc",
+    "language": "english",
+    "funding": "fully-funded",
+    "deadline": "varies",
+    "link": "https://marie-sklodowska-curie-actions.ec.europa.eu/actions/postdoctoral-fellowships"
+  },
+  {
+    "name": "Fulbright Program",
+    "type": "fellowship",
+    "country": "United States",
+    "level": "master, phd, postdoc",
+    "language": "english",
+    "funding": "varies",
+    "deadline": "varies",
+    "link": "https://fulbrightprogram.org/"
+  },
+  {
+    "name": "DAAD Research Grants in Germany",
+    "type": "fellowship",
+    "country": "Germany",
+    "level": "phd, postdoc",
+    "language": "english, german",
+    "funding": "stipend",
+    "deadline": "varies",
+    "link": "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database/?detail=57742121"
+  },
+  {
+    "name": "Max Planck School Matter to Life Undergrad Internships (MtL-URO)",
+    "type": "research",
+    "country": "Germany",
+    "level": "bachelor",
+    "language": "english",
+    "funding": "fully-funded",
+    "deadline": "varies",
+    "link": "https://mattertolife.maxplanckschools.org/uro-research-internship"
   }
 ]
 
